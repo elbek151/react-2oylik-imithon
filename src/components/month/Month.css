@@ -1,0 +1,48 @@
+.p{
+  width: 89px;
+height: 20px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 20px;
+letter-spacing: 0%;
+color: red;
+}
+.h{
+  width: 400px;
+height: 48px;
+angle: 0 deg;
+opacity: 1;
+font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 4%;
+color: black;
+margin-top: 20px;
+
+}
+.btn{
+  width: 159px;
+height: 56px;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 4px;
+padding-top: 16px;
+padding-right: 48px;
+padding-bottom: 16px;
+padding-left: 48px;
+background-color: red;
+color: white;
+}
+.kategoriya:hover{
+  background-color: red;
+  color: white;
+}

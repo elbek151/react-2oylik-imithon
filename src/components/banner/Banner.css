@@ -1,0 +1,26 @@
+p{
+  width: 64px;
+height: 20px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 20px;
+letter-spacing: 0%;
+}
+h1{
+  width: 211px;
+height: 48px;
+angle: 0 deg;
+opacity: 1;
+font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 4%;
+}

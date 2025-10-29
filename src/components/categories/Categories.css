@@ -1,0 +1,92 @@
+.catogure {
+  gap: 20px;
+  margin-top: 50px;
+}
+.catogure h2{
+  width: 379px;
+height: 48px;
+angle: 0 deg;
+opacity: 1;
+font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 4%;
+}
+.catogure h1{
+  width: 80px;
+height: 40px;
+gap: 16px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-style: SemiBold;
+leading-trim: NONE;
+color: red;
+}
+.kategoriyalar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 50px;
+  margin-left: -200px;
+}
+
+.kategoriya {
+  width: 160px;
+  height: 130px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.kategoriyaRasm {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 10px;
+}
+
+.kategoriyaNomi {
+  font-size: 16px;
+  font-weight: 500;
+}
+button{
+width: 46px;
+height: 46px;
+gap: 20px;
+angle: 0 deg;
+opacity: 1;
+border: none;
+border-radius: 50%;
+margin-left: 900px;
+background: #FFFFFF;
+}
+.tel{
+  width: 892px;
+height: 344px;
+angle: 0 deg;
+opacity: 1;
+top: 182px;
+left: 413px;
+}
+.chiziq{
+  width: 1170px;
+height: 1px;
+top: 1798px;
+left: 135px;
+border-width: 0.5px;
+color: #000000;
+}
+
+.kategoriya:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
