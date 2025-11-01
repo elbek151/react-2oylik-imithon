@@ -1,0 +1,90 @@
+.royxatdan-otish {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.chap-qism {
+  flex: 1;
+  background-color: #eaf5f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rasm {
+  width: 100%;
+  max-width: 800px;
+}
+
+.ong-qism {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 80px;
+}
+
+.sarlavha {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.kichik-matn {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.forma {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.kiritish {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+  font-size: 16px;
+  outline: none;
+}
+
+.tugma-qizil {
+  background-color: #db4444;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.tugma-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  padding: 12px 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.google-rasm {
+  width: 20px;
+  height: 20px;
+}
+
+.past-matn {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.kirish-link {
+  color: #000;
+  text-decoration: underline;
+}

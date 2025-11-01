@@ -1,0 +1,118 @@
+.oyoq {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 80px 30px 80px;
+  font-family: sans-serif;
+  margin-top: 80px;
+}
+
+.oyoq-ichida {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.bo‘lim {
+  max-width: 220px;
+}
+
+.oyoq-sarlavha {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.kichik-sarlavha {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.oyoq-matn {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.email-quti {
+  display: flex;
+  align-items: center;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.email-quti input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 8px 10px;
+  outline: none;
+}
+
+.email-quti button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.ilovalar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ilovalar img {
+  width: 90px;
+}
+
+.playlar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ijtimoiy {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.ijtimoiy svg {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.ijtimoiy svg:hover {
+  color: #ff6600;
+}
+
+.pastki-qism {
+  text-align: center;
+  border-top: 1px solid #222;
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #888;
+}
+
+@media (max-width: 1024px) {
+  .oyoq-ichida {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+.gogle{
+  width: 1px;
+  border-radius: 50%;
+}
+.appstore{
+  width: 1px;
+  border-radius: 50%;
+
+}
