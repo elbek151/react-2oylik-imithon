@@ -1,12 +1,11 @@
-import React from 'react';
 import './Banner.css';
 import gamepad from '../../assets/oyin.svg';
 import keyboard from '../../assets/klaviatura.svg';
 import chair from '../../assets/stul.svg';
 import samsung from '../../assets/samsung.svg';
-import like from '../../assets/like.svg'; // ❤️ yurak rasmi qo‘shildi
+import like from '../../assets/like.svg'; 
 
-const products = [
+const monthProducts = [
   {
     id: 1,
     img: gamepad,
@@ -54,7 +53,7 @@ const Banner = () => {
     <div className="container">
       <div className="banner">
         <div className="banner-header">
-          <h4 className="today">Today’s</h4>
+          <h4 className="today">Today's</h4>
           <h2 className="flash">Flash Sales</h2>
 
           <div className="timer">
@@ -75,28 +74,33 @@ const Banner = () => {
               <h3>56</h3>
             </div>
           </div>
-        </div>
+        </div>  
 
         <div className="product-list">
-          {products.map((item) => (
+          {monthProducts.map((item) => (
             <div key={item.id} className="product-card">
-              <div className="discount">{item.discount}</div>
+              <div className="discount" onClick={() =>
+                addKorinka(item)}>
+                  {item.discount}</div>
 
-              <img src={like} alt="like" className="like-icon" />
+              <img src={like} alt="like" className="month-like" />
 
-              <img src={item.img} alt={item.name} className="product-img" />
-              <h3 className="product-name">{item.name}</h3>
+              <img src={item.img} alt={item.name} className="month-img" />
+              <h3 className="month-name">{item.name}</h3>
 
-              <div className="price">
+              <div className="month-price">
                 <span className="new">${item.price}</span>
-                <span className="old">${item.oldPrice}</span>
+                <span className="new">${item.price}</span>
+                   {item.oldPrice && <span className="old">${item.oldPrice}</span>}
               </div>
 
-              <button className="cart-btn">Add to Cart</button>
+              <button className="month-cart-btn" onClick={() => addToKorzinka(item)}>Add to Cart</button>
             </div>
           ))}
         </div>
       </div>
+        <img src="https://encryp
+      ted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN1MxQpdnaeXnxFs5jCVLMh1XOkC5ZHuksBw&s" alt="" />
     </div>
   );
 };

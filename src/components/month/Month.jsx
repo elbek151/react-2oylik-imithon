@@ -1,16 +1,16 @@
-import React from 'react';
 import './Month.css';
 
-import coat from '../../assets/coat.svg';
+import coat2 from '../../assets/coat2.svg';
 import bag from '../../assets/bag.svg';
 import cooler from '../../assets/cooler.svg';
 import bookshelf from '../../assets/bookshelf.svg';
 import your from '../../assets/your.svg';
-import like from '../../assets/like.svg'; 
+import likeImg from '../../assets/like.svg'; 
+
 const monthProducts = [
   {
     id: 1,
-    img: coat,
+    img: coat2,
     name: 'The north coat',
     price: 260,
     oldPrice: 360,
@@ -46,7 +46,7 @@ const monthProducts = [
   },
 ];
 
-const Month = () => {
+const Month = ({ addLike, addToKorzinka }) => {
   return (
     <div className="container">
       <div className="month-header">
@@ -57,8 +57,8 @@ const Month = () => {
       <div className="month-products">
         {monthProducts.map((item) => (
           <div key={item.id} className="month-card">
-            <div className="like-wrap">
-              <img src={like} alt="like" className="month-like" />
+            <div className="like-wrap" onClick={() => addLike(item)}>
+             <img src={likeImg} alt="like" className="month-like" />
             </div>
 
             <img src={item.img} alt={item.name} className="month-img" />
@@ -70,15 +70,16 @@ const Month = () => {
               {item.oldPrice && <span className="old">${item.oldPrice}</span>}
             </div>
 
-            <button className="month-cart-btn">Add to Cart</button>
+            <button
+              className="month-cart-btn"
+              onClick={() => addToKorzinka(item)}
+            >
+              Add to Cart
+            </button>
           </div>
         ))}
       </div>
 
-      <br /><br /><br />
-      <div className="your">
-        <img src={your} alt="your" />
-      </div>
     </div>
   );
 };

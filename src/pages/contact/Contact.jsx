@@ -1,35 +1,61 @@
 import React from 'react'
-import {  } from 'react-router-dom'
-import  "./Contact.css";
+import './Contact.css'
 
 const Contact = () => {
   return (
     <div>
-      <div className='container'>
-<div className="contact">
-  <p className='hom'>Home / Contact</p>
-
-<div className='call'>
-  <h2>Call To Us</h2>
-</div>
-<div className='we'>
-  <p>We are available 24/7, 7 days a week.
-    We are available 24/7, 7 days a week.
-    Phone: +8801611112222
-  </p>
-</div>
-<h1>________________</h1>
-<br /><br />
-<div className='to'>
-  <h2>Write To US</h2>
-</div>
-<div className='fill'>
-  <p>Fill out our form and we will contact you within 24 hours.
-Emails: customer@exclusive.com
-Emails: support@exclusive.com</p>
-</div>
-</div>
+    <div className="continer">
+      <div className="aloqaAsosiy">
+      <div className="yolBoshlanishi">
+        <span>Bosh sahifa</span> / <span className="faolSahifa">Aloqa</span>
       </div>
+      <div className="aloqaQismi">
+        <div className="aloqaMalumotlari">
+          <div className="aloqaKartasi">
+            <div className="ikonkaTelefon">📞</div>
+            <div className="sarlavha">Bizga Qo'ng'iroq Qiling</div>
+            <p>Biz har doim 24/7 mavjudmiz.</p>
+            <p>Telefon: +8801611112222</p>
+            <hr />
+          </div>
+          <div className="aloqaKartasi">
+            <div className="ikonkaPochta">✉️</div>
+            <div className="sarlavha">Bizga Yozing</div>
+            <p>Formani to'ldiring va biz 24 soat ichida bog'lamiz.</p>
+            <p>Email: customer@exclusive.com</p>
+            <p>Email: support@exclusive.com</p>
+          </div>
+        </div>
+        <form className="aloqaForma">
+          <input
+            type="text"
+            placeholder="Ismingiz *"
+            required
+            className="matnKiritish"
+          />
+          <input
+            type="email"
+            placeholder="Emailingiz *"
+            required
+            className="matnKiritish"
+          />
+          <input
+            type="tel"
+            placeholder="Telefon raqamingiz *"
+            required
+            className="matnKiritish"
+          />
+          <textarea
+            placeholder="Xabaringiz"
+            className="matnHududi"
+          ></textarea>
+          <button type="submit" className="yuborishTugmasi">
+            Xabar Yuborish
+          </button>
+        </form>
+      </div>
+    </div>
+</div>  
     </div>
   );
 }

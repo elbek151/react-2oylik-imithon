@@ -1,0 +1,59 @@
+.imglar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 50px;
+    gap: 30px;
+    margin-left: -200px;
+}
+.imglar img{
+    width: 230px;
+    height: 150px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    .imglar{
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-left: 0;
+    }
+    .imglar img{
+        width: 45%;
+        height: auto;
+    }
+}
+@media (max-width: 400px) {
+    .imglar img{
+        width: 100%;
+    }
+}
+
+
+
+.phone:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: red;
+}
+.computer:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: red;
+}
+
+.smart:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: red;
+}
+
+.camera:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: red;
+}
+.head:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: red;
+}
+
+.game:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: red;
+}

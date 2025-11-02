@@ -12,7 +12,6 @@
   width: 114px;
 height: 21px;
 gap: 12px;
-angle: 0 deg;
 opacity: 1;
 top: 222px;
 left: 135px;
@@ -32,13 +31,11 @@ color: #000000;
   color: #000000;
   width: 277px;
 height: 64px;
-angle: 0 deg;
 opacity: 1;
 font-family: Inter;
 font-weight: 600;
 font-style: Semi Bold;
 font-size: 54px;
-leading-trim: NONE;
 line-height: 64px;
 letter-spacing: 6%;
 text-align: justify;
@@ -48,7 +45,6 @@ text-align: justify;
   width: 525px;
 height: 232px;
 gap: 24px;
-angle: 0 deg;
 opacity: 1;
  }
  .lop{
@@ -61,7 +57,6 @@ opacity: 1;
  .qiz{
   width: 605px; 
 height: 609px;
-angle: 0 deg;
 opacity: 1;
 top: 285px;
 left: 735px;
@@ -107,7 +102,7 @@ border-bottom-left-radius: 4px;
   object-fit: cover;
 }
 
-img[alt=""] {
+img{
   width: 100%;
   margin-bottom: 40px;
   border-radius: 10px;

@@ -1,4 +1,3 @@
-import React from 'react';
 import './About.css';
 import act from '../../assets/act.svg';
 import qizla from '../../assets/qizla.svg';
@@ -33,7 +32,6 @@ const About = () => {
   return (
     <div className="container">
       <div className="about">
-        <h1>Home / About</h1>
       </div>
 
       <br />

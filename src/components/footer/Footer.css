@@ -13,7 +13,7 @@
   gap: 40px;
 }
 
-.bo‘lim {
+.bolim {
   max-width: 220px;
 }
 
@@ -83,14 +83,8 @@
   font-size: 18px;
 }
 
-.ijtimoiy svg {
-  cursor: pointer;
-  transition: color 0.3s;
-}
 
-.ijtimoiy svg:hover {
-  color: #ff6600;
-}
+
 
 .pastki-qism {
   text-align: center;
@@ -108,11 +102,9 @@
   }
 }
 .gogle{
-  width: 1px;
   border-radius: 50%;
 }
 .appstore{
-  width: 1px;
   border-radius: 50%;
 
 }

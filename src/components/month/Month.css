@@ -51,12 +51,12 @@
   gap: 8px;
 }
 
-.month-price .new {
+.month-price new {
   color: #db4444;
   font-weight: 600;
 }
 
-.month-price .old {
+.month-price old {
   color: #aaa;
   text-decoration: line-through;
 }
@@ -124,4 +124,75 @@ margin-left: 50px;
 .month-cart-btn:hover {
   background-color: #b83737;
   transform: scale(1.03);
+}
+
+
+.by{
+  display: flex;
+  margin-left: 50px;
+}
+.month-products {
+  display: flex;
+  gap: 40px;
+  margin-left: 2px;
+} 
+.month-card {
+  flex: 0 0 220px;
+}
+.month-img {
+  height: 150px;
+}
+.month-header {
+  margin-top: 60px;
+}
+@media (max-width: 600px) {
+  .month-products {
+    flex-direction: column;
+    gap: 20px;
+    margin-left: 0;
+  }
+
+  .month-card {
+    flex: 0 0 100%;
+    padding: 10px;
+  }
+
+  .month-img {
+    height: 120px;
+  }
+
+  .month-header {
+    text-align: center;
+    margin-top: 40px;
+  }
+}
+@media (max-width: 400px) {
+  .month-card {
+    padding: 8px;
+  }
+
+  .month-img {
+    height: 100px;
+  }
+
+  .month-name {
+    font-size: 14px;
+  }
+
+  .month-price .new,
+  .month-price .old {
+    font-size: 12px;
+  }
+
+  .month-rating {
+    font-size: 12px;
+  }
+}
+.your img{
+  width: 1px;
+  border-radius: 50%;
+}
+.by img{
+  width: 1px;
+  border-radius: 50%;
 }

@@ -1,4 +1,3 @@
-import React from 'react';
 import './signup.css';
 import tele from '../../assets/tele.svg'; 
 
